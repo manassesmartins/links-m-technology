@@ -184,6 +184,23 @@
       @media (prefers-reduced-motion: reduce) {
         .whats, .buy { transition: none; }
       }
+      .page-nav {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 56px;
+        margin: 26px 0 8px;
+        padding: 14px 18px;
+        border-radius: var(--radius);
+        background: var(--cyan);
+        color: #00222a;
+        font-size: 1.05rem;
+        font-weight: 800;
+        text-decoration: none;
+        transition: transform 0.15s ease, background 0.15s ease;
+      }
+      .page-nav:active { transform: scale(0.985); background: #4deeff; }
     </style>
   </head>
   <body>
@@ -454,6 +471,8 @@
           </div>
         </article>
       </div>
+
+      <a class="page-nav" href="pagina-2.html">Página 2 — Ver produtos #031 em diante →</a>
 
       <footer>
         <p>Preços conferidos em 15/12/2026 — podem mudar a qualquer momento na loja.<br />
